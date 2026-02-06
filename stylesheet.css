@@ -11,6 +11,251 @@ body {
 .container {
 	display: none;
 }
+
+.welcome-message {
+	position: fixed;
+	top: 48%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	z-index: 9999;
+	color: #fff;
+	font-family: 'Signika', sans-serif;
+	padding: 20px 30px;
+	background: rgba(0, 0, 0, 0.8);
+	border-radius: 15px;
+	border: 2px solid #FFD700;
+	box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+	animation: welcomePulse 2s ease-in-out infinite;
+	max-width: 85%;
+	width: 500px;
+}
+
+@keyframes welcomePulse {
+	0%, 100% {
+		box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+	}
+	50% {
+		box-shadow: 0 0 50px rgba(255, 215, 0, 0.8);
+	}
+}
+
+.welcome-title {
+	font-size: 32px;
+	color: #FFD700;
+	margin-bottom: 12px;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+	animation: titleBounce 1s ease-in-out infinite;
+}
+
+@keyframes titleBounce {
+	0%, 100% { transform: translateY(0); }
+	50% { transform: translateY(-10px); }
+}
+
+.welcome-text {
+	font-size: 16px;
+	color: #FFA500;
+	margin: 6px 0;
+	text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.welcome-subtitle {
+	font-size: 18px;
+	color: #FF69B4;
+	margin: 12px 0;
+	font-weight: bold;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.welcome-desc {
+	font-size: 14px;
+	color: #87CEEB;
+	margin: 5px 0;
+	text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.birthday-note {
+	font-size: 15px;
+	color: #00FF00;
+	margin-top: 15px;
+	font-weight: bold;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+	animation: noteGlow 1.5s ease-in-out infinite;
+}
+
+@keyframes noteGlow {
+	0%, 100% {
+		color: #00FF00;
+		text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+	}
+	50% {
+		color: #90EE90;
+		text-shadow: 0 0 20px rgba(0, 255, 0, 0.8);
+	}
+}
+
+.arrow-indicator {
+	position: fixed;
+	bottom: 80px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 10000;
+	text-align: center;
+}
+
+.arrow-indicator .arrow-text {
+	color: #FFD700;
+	font-size: 20px;
+	font-weight: bold;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+	margin-bottom: 10px;
+	font-family: 'Signika', sans-serif;
+	animation: textBlink 1s ease-in-out infinite;
+}
+
+.arrow-indicator .arrow {
+	font-size: 40px;
+	color: #FFD700;
+	animation: arrowBounce 1s ease-in-out infinite;
+	text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+@keyframes arrowBounce {
+	0%, 100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(10px);
+	}
+}
+
+@keyframes textBlink {
+	0%, 100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.6;
+	}
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+	.welcome-message {
+		top: 40%;
+		width: 90%;
+		max-width: 90%;
+		padding: 15px 20px;
+	}
+
+	.welcome-title {
+		font-size: 24px;
+		margin-bottom: 10px;
+	}
+
+	.welcome-text {
+		font-size: 14px;
+		margin: 5px 0;
+	}
+
+	.welcome-subtitle {
+		font-size: 15px;
+		margin: 10px 0;
+	}
+
+	.welcome-desc {
+		font-size: 12px;
+		margin: 4px 0;
+	}
+
+	.birthday-note {
+		font-size: 13px;
+		margin-top: 12px;
+	}
+
+	.arrow-indicator {
+		bottom: 70px;
+	}
+
+	.arrow-indicator .arrow-text {
+		font-size: 16px;
+		margin-bottom: 8px;
+	}
+
+	.arrow-indicator .arrow {
+		font-size: 30px;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.balloons {
+		width: 70px;
+		height: 128px;
+		background-size: 70px 128px;
+	}
+
+	.balloons h2 {
+		font-size: 35px;
+		text-shadow: 3px 3px 3px #FFF;
+	}
+}
+
+@media screen and (max-width: 480px) {
+	.welcome-message {
+		top: 35%;
+		width: 95%;
+		padding: 12px 15px;
+	}
+
+	.welcome-title {
+		font-size: 20px;
+		margin-bottom: 8px;
+	}
+
+	.welcome-text {
+		font-size: 13px;
+		margin: 4px 0;
+	}
+
+	.welcome-subtitle {
+		font-size: 14px;
+		margin: 8px 0;
+	}
+
+	.welcome-desc {
+		font-size: 11px;
+		margin: 3px 0;
+	}
+
+	.birthday-note {
+		font-size: 12px;
+		margin-top: 10px;
+	}
+
+	.arrow-indicator {
+		bottom: 65px;
+	}
+
+	.arrow-indicator .arrow-text {
+		font-size: 14px;
+		margin-bottom: 5px;
+	}
+
+	.arrow-indicator .arrow {
+		font-size: 25px;
+	}
+
+	.balloons {
+		width: 50px;
+		height: 91px;
+		background-size: 50px 91px;
+	}
+
+	.balloons h2 {
+		font-size: 25px;
+		text-shadow: 2px 2px 2px #FFF;
+	}
+}
 .peach {
 	background-color: #FFDAB9;
 	
@@ -117,6 +362,7 @@ body {
 	width: 50px;
 	height: 50px;
 	margin: auto;
+	background-image: url('bulb.png');
 	background-repeat: no-repeat no-repeat;
 	background-position:center 0px;
 	background-size: 50px 50px;
